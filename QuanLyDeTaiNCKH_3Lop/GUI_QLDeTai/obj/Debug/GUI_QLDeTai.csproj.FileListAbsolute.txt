@@ -1,0 +1,30 @@
+D:\Lưu code\C#\QuanLyDeTaiNCKH_3Lop\GUI_QLDeTai\bin\Debug\GUI_QLDeTai.exe.config
+D:\Lưu code\C#\QuanLyDeTaiNCKH_3Lop\GUI_QLDeTai\bin\Debug\GUI_QLDeTai.exe
+D:\Lưu code\C#\QuanLyDeTaiNCKH_3Lop\GUI_QLDeTai\bin\Debug\GUI_QLDeTai.pdb
+D:\Lưu code\C#\QuanLyDeTaiNCKH_3Lop\GUI_QLDeTai\bin\Debug\BLL_QLDeTai.dll
+D:\Lưu code\C#\QuanLyDeTaiNCKH_3Lop\GUI_QLDeTai\bin\Debug\DTO_QLDeTai.dll
+D:\Lưu code\C#\QuanLyDeTaiNCKH_3Lop\GUI_QLDeTai\bin\Debug\DAL_QLDeTai.dll
+D:\Lưu code\C#\QuanLyDeTaiNCKH_3Lop\GUI_QLDeTai\bin\Debug\BLL_QLDeTai.pdb
+D:\Lưu code\C#\QuanLyDeTaiNCKH_3Lop\GUI_QLDeTai\bin\Debug\DTO_QLDeTai.pdb
+D:\Lưu code\C#\QuanLyDeTaiNCKH_3Lop\GUI_QLDeTai\bin\Debug\DAL_QLDeTai.pdb
+D:\Lưu code\C#\QuanLyDeTaiNCKH_3Lop\GUI_QLDeTai\obj\Debug\GUI_QLDeTai.csproj.AssemblyReference.cache
+D:\Lưu code\C#\QuanLyDeTaiNCKH_3Lop\GUI_QLDeTai\obj\Debug\GUI_QLDeTai.csproj.CoreCompileInputs.cache
+D:\Lưu code\C#\QuanLyDeTaiNCKH_3Lop\GUI_QLDeTai\obj\Debug\GUI_QLDe.3A25C549.Up2Date
+D:\Lưu code\C#\QuanLyDeTaiNCKH_3Lop\GUI_QLDeTai\obj\Debug\GUI_QLDeTai.exe
+D:\Lưu code\C#\QuanLyDeTaiNCKH_3Lop\GUI_QLDeTai\obj\Debug\GUI_QLDeTai.pdb
+D:\Lưu code\C#\QuanLyDeTaiNCKH_3Lop\GUI_QLDeTai\obj\Debug\GUI_QLDeTai.exe.config
+C:\Users\Ngoc\Downloads\QuanLyDeTaiNCKH_3Lop\GUI_QLDeTai\bin\Debug\GUI_QLDeTai.exe.config
+C:\Users\Ngoc\Downloads\QuanLyDeTaiNCKH_3Lop\GUI_QLDeTai\bin\Debug\GUI_QLDeTai.exe
+C:\Users\Ngoc\Downloads\QuanLyDeTaiNCKH_3Lop\GUI_QLDeTai\bin\Debug\GUI_QLDeTai.pdb
+C:\Users\Ngoc\Downloads\QuanLyDeTaiNCKH_3Lop\GUI_QLDeTai\bin\Debug\BLL_QLDeTai.dll
+C:\Users\Ngoc\Downloads\QuanLyDeTaiNCKH_3Lop\GUI_QLDeTai\bin\Debug\DTO_QLDeTai.dll
+C:\Users\Ngoc\Downloads\QuanLyDeTaiNCKH_3Lop\GUI_QLDeTai\bin\Debug\DAL_QLDeTai.dll
+C:\Users\Ngoc\Downloads\QuanLyDeTaiNCKH_3Lop\GUI_QLDeTai\bin\Debug\BLL_QLDeTai.pdb
+C:\Users\Ngoc\Downloads\QuanLyDeTaiNCKH_3Lop\GUI_QLDeTai\bin\Debug\DTO_QLDeTai.pdb
+C:\Users\Ngoc\Downloads\QuanLyDeTaiNCKH_3Lop\GUI_QLDeTai\bin\Debug\DAL_QLDeTai.pdb
+C:\Users\Ngoc\Downloads\QuanLyDeTaiNCKH_3Lop\GUI_QLDeTai\obj\Debug\GUI_QLDeTai.csproj.AssemblyReference.cache
+C:\Users\Ngoc\Downloads\QuanLyDeTaiNCKH_3Lop\GUI_QLDeTai\obj\Debug\GUI_QLDeTai.exe.config
+C:\Users\Ngoc\Downloads\QuanLyDeTaiNCKH_3Lop\GUI_QLDeTai\obj\Debug\GUI_QLDeTai.csproj.CoreCompileInputs.cache
+C:\Users\Ngoc\Downloads\QuanLyDeTaiNCKH_3Lop\GUI_QLDeTai\obj\Debug\GUI_QLDe.3A25C549.Up2Date
+C:\Users\Ngoc\Downloads\QuanLyDeTaiNCKH_3Lop\GUI_QLDeTai\obj\Debug\GUI_QLDeTai.exe
+C:\Users\Ngoc\Downloads\QuanLyDeTaiNCKH_3Lop\GUI_QLDeTai\obj\Debug\GUI_QLDeTai.pdb

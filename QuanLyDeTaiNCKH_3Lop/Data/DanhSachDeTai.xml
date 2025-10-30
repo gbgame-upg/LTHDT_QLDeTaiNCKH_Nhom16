@@ -1,0 +1,292 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DanhSachDeTai>
+  <!-- ==================== ĐỀ TÀI LÝ THUYẾT ==================== -->
+  <DeTai LoaiDeTai="LyThuyet">
+    <MaDeTai>DT001</MaDeTai>
+    <TenDeTai>Nghiên cứu thuật toán Machine Learning trong y tế</TenDeTai>
+    <NgayBatDau>2024-01-15</NgayBatDau>
+    <NgayKetThuc>2024-07-30</NgayKetThuc>
+    <HeSoTangKinhPhi>1.0</HeSoTangKinhPhi>
+    <SinhVienChuTri>
+      <MaSo>SV001</MaSo>
+      <HoTen>Nguyen Van An</HoTen>
+      <Khoa>Khoa Cong Nghe Thong Tin</Khoa>
+    </SinhVienChuTri>
+    <GiangVienHuongDan>
+      <MaSo>GV001</MaSo>
+      <HoTen>TS. Tran Thi Bich</HoTen>
+      <Khoa>Khoa Cong Nghe Thong Tin</Khoa>
+    </GiangVienHuongDan>
+    <ApDungThucTe>true</ApDungThucTe>
+  </DeTai>
+
+  <DeTai LoaiDeTai="LyThuyet">
+    <MaDeTai>DT002</MaDeTai>
+    <TenDeTai>Phân tích lý thuyết đồ thị và ứng dụng</TenDeTai>
+    <NgayBatDau>2024-02-01</NgayBatDau>
+    <NgayKetThuc>2024-05-20</NgayKetThuc>
+    <HeSoTangKinhPhi>1.0</HeSoTangKinhPhi>
+    <SinhVienChuTri>
+      <MaSo>SV002</MaSo>
+      <HoTen>Le Thi Mai</HoTen>
+      <Khoa>Khoa Toan Hoc</Khoa>
+    </SinhVienChuTri>
+    <GiangVienHuongDan>
+      <MaSo>GV002</MaSo>
+      <HoTen>PGS. Pham Van Cuong</HoTen>
+      <Khoa>Khoa Toan Hoc</Khoa>
+    </GiangVienHuongDan>
+    <ApDungThucTe>false</ApDungThucTe>
+  </DeTai>
+
+  <DeTai LoaiDeTai="LyThuyet">
+    <MaDeTai>DT003</MaDeTai>
+    <TenDeTai>Mô hình hóa dữ liệu lớn trong IoT</TenDeTai>
+    <NgayBatDau>2024-03-10</NgayBatDau>
+    <NgayKetThuc>2024-09-15</NgayKetThuc>
+    <HeSoTangKinhPhi>1.0</HeSoTangKinhPhi>
+    <SinhVienChuTri>
+      <MaSo>SV003</MaSo>
+      <HoTen>Hoang Van Binh</HoTen>
+      <Khoa>Khoa Cong Nghe Thong Tin</Khoa>
+    </SinhVienChuTri>
+    <GiangVienHuongDan>
+      <MaSo>GV001</MaSo>
+      <HoTen>TS. Tran Thi Bich</HoTen>
+      <Khoa>Khoa Cong Nghe Thong Tin</Khoa>
+    </GiangVienHuongDan>
+    <ApDungThucTe>true</ApDungThucTe>
+  </DeTai>
+
+  <!-- ==================== ĐỀ TÀI KINH TẾ ==================== -->
+  <DeTai LoaiDeTai="KinhTe">
+    <MaDeTai>DT004</MaDeTai>
+    <TenDeTai>Khảo sát hành vi tiêu dùng thế hệ Z</TenDeTai>
+    <NgayBatDau>2024-01-20</NgayBatDau>
+    <NgayKetThuc>2024-06-30</NgayKetThuc>
+    <HeSoTangKinhPhi>1.0</HeSoTangKinhPhi>
+    <SinhVienChuTri>
+      <MaSo>SV004</MaSo>
+      <HoTen>Phan Thi Diem</HoTen>
+      <Khoa>Khoa Kinh Te</Khoa>
+    </SinhVienChuTri>
+    <GiangVienHuongDan>
+      <MaSo>GV003</MaSo>
+      <HoTen>ThS. Nguyen Hoang Dung</HoTen>
+      <Khoa>Khoa Kinh Te</Khoa>
+    </GiangVienHuongDan>
+    <SoCauHoiKhaoSat>150</SoCauHoiKhaoSat>
+  </DeTai>
+
+  <DeTai LoaiDeTai="KinhTe">
+    <MaDeTai>DT005</MaDeTai>
+    <TenDeTai>Phân tích thị trường bất động sản TP.HCM</TenDeTai>
+    <NgayBatDau>2024-02-15</NgayBatDau>
+    <NgayKetThuc>2024-07-15</NgayKetThuc>
+    <HeSoTangKinhPhi>1.0</HeSoTangKinhPhi>
+    <SinhVienChuTri>
+      <MaSo>SV005</MaSo>
+      <HoTen>Vo Van Em</HoTen>
+      <Khoa>Khoa Kinh Te</Khoa>
+    </SinhVienChuTri>
+    <GiangVienHuongDan>
+      <MaSo>GV003</MaSo>
+      <HoTen>ThS. Nguyen Hoang Dung</HoTen>
+      <Khoa>Khoa Kinh Te</Khoa>
+    </GiangVienHuongDan>
+    <SoCauHoiKhaoSat>80</SoCauHoiKhaoSat>
+  </DeTai>
+
+  <DeTai LoaiDeTai="KinhTe">
+    <MaDeTai>DT006</MaDeTai>
+    <TenDeTai>Đánh giá hiệu quả đầu tư startup công nghệ</TenDeTai>
+    <NgayBatDau>2023-11-01</NgayBatDau>
+    <NgayKetThuc>2024-04-30</NgayKetThuc>
+    <HeSoTangKinhPhi>1.0</HeSoTangKinhPhi>
+    <SinhVienChuTri>
+      <MaSo>SV006</MaSo>
+      <HoTen>Tran Van Phuc</HoTen>
+      <Khoa>Khoa Kinh Te</Khoa>
+    </SinhVienChuTri>
+    <GiangVienHuongDan>
+      <MaSo>GV004</MaSo>
+      <HoTen>PGS.TS. Le Minh Giang</HoTen>
+      <Khoa>Khoa Kinh Te</Khoa>
+    </GiangVienHuongDan>
+    <SoCauHoiKhaoSat>120</SoCauHoiKhaoSat>
+  </DeTai>
+
+  <!-- ==================== ĐỀ TÀI CÔNG NGHỆ ==================== -->
+  <DeTai LoaiDeTai="CongNghe">
+    <MaDeTai>DT007</MaDeTai>
+    <TenDeTai>Ứng dụng di động quản lý sức khỏe</TenDeTai>
+    <NgayBatDau>2024-01-05</NgayBatDau>
+    <NgayKetThuc>2024-06-20</NgayKetThuc>
+    <HeSoTangKinhPhi>1.0</HeSoTangKinhPhi>
+    <SinhVienChuTri>
+      <MaSo>SV007</MaSo>
+      <HoTen>Nguyen Thi Hong</HoTen>
+      <Khoa>Khoa Cong Nghe Thong Tin</Khoa>
+    </SinhVienChuTri>
+    <GiangVienHuongDan>
+      <MaSo>GV005</MaSo>
+      <HoTen>TS. Dang Van Hung</HoTen>
+      <Khoa>Khoa Cong Nghe Thong Tin</Khoa>
+    </GiangVienHuongDan>
+    <MoiTruong>mobile</MoiTruong>
+  </DeTai>
+
+  <DeTai LoaiDeTai="CongNghe">
+    <MaDeTai>DT008</MaDeTai>
+    <TenDeTai>Website thương mại điện tử bán hàng thời trang</TenDeTai>
+    <NgayBatDau>2024-02-20</NgayBatDau>
+    <NgayKetThuc>2024-08-30</NgayKetThuc>
+    <HeSoTangKinhPhi>1.0</HeSoTangKinhPhi>
+    <SinhVienChuTri>
+      <MaSo>SV008</MaSo>
+      <HoTen>Pham Minh Khoi</HoTen>
+      <Khoa>Khoa Cong Nghe Thong Tin</Khoa>
+    </SinhVienChuTri>
+    <GiangVienHuongDan>
+      <MaSo>GV005</MaSo>
+      <HoTen>TS. Dang Van Hung</HoTen>
+      <Khoa>Khoa Cong Nghe Thong Tin</Khoa>
+    </GiangVienHuongDan>
+    <MoiTruong>web</MoiTruong>
+  </DeTai>
+
+  <DeTai LoaiDeTai="CongNghe">
+    <MaDeTai>DT009</MaDeTai>
+    <TenDeTai>Phần mềm quản lý thư viện Desktop</TenDeTai>
+    <NgayBatDau>2024-03-01</NgayBatDau>
+    <NgayKetThuc>2024-05-30</NgayKetThuc>
+    <HeSoTangKinhPhi>1.0</HeSoTangKinhPhi>
+    <SinhVienChuTri>
+      <MaSo>SV009</MaSo>
+      <HoTen>Bui Thi Lan</HoTen>
+      <Khoa>Khoa Cong Nghe Thong Tin</Khoa>
+    </SinhVienChuTri>
+    <GiangVienHuongDan>
+      <MaSo>GV001</MaSo>
+      <HoTen>TS. Tran Thi Bich</HoTen>
+      <Khoa>Khoa Cong Nghe Thong Tin</Khoa>
+    </GiangVienHuongDan>
+    <MoiTruong>window</MoiTruong>
+  </DeTai>
+
+  <DeTai LoaiDeTai="CongNghe">
+    <MaDeTai>DT010</MaDeTai>
+    <TenDeTai>Hệ thống học trực tuyến Web-based</TenDeTai>
+    <NgayBatDau>2023-10-15</NgayBatDau>
+    <NgayKetThuc>2024-05-15</NgayKetThuc>
+    <HeSoTangKinhPhi>1.0</HeSoTangKinhPhi>
+    <SinhVienChuTri>
+      <MaSo>SV010</MaSo>
+      <HoTen>Do Van Minh</HoTen>
+      <Khoa>Khoa Cong Nghe Thong Tin</Khoa>
+    </SinhVienChuTri>
+    <GiangVienHuongDan>
+      <MaSo>GV006</MaSo>
+      <HoTen>ThS. Vo Thi Ngoc</HoTen>
+      <Khoa>Khoa Cong Nghe Thong Tin</Khoa>
+    </GiangVienHuongDan>
+    <MoiTruong>web</MoiTruong>
+  </DeTai>
+
+  <!-- ==================== CÁc ĐỀ TÀI KHÁC ==================== -->
+  <DeTai LoaiDeTai="LyThuyet">
+    <MaDeTai>DT011</MaDeTai>
+    <TenDeTai>Nghiên cứu mô hình Deep Learning nhận dạng khuôn mặt</TenDeTai>
+    <NgayBatDau>2023-09-01</NgayBatDau>
+    <NgayKetThuc>2024-03-01</NgayKetThuc>
+    <HeSoTangKinhPhi>1.0</HeSoTangKinhPhi>
+    <SinhVienChuTri>
+      <MaSo>SV011</MaSo>
+      <HoTen>Ha Van Nam</HoTen>
+      <Khoa>Khoa Cong Nghe Thong Tin</Khoa>
+    </SinhVienChuTri>
+    <GiangVienHuongDan>
+      <MaSo>GV006</MaSo>
+      <HoTen>ThS. Vo Thi Ngoc</HoTen>
+      <Khoa>Khoa Cong Nghe Thong Tin</Khoa>
+    </GiangVienHuongDan>
+    <ApDungThucTe>true</ApDungThucTe>
+  </DeTai>
+
+  <DeTai LoaiDeTai="CongNghe">
+    <MaDeTai>DT012</MaDeTai>
+    <TenDeTai>App mobile đặt vé xem phim trực tuyến</TenDeTai>
+    <NgayBatDau>2024-04-01</NgayBatDau>
+    <NgayKetThuc>2024-10-31</NgayKetThuc>
+    <HeSoTangKinhPhi>1.0</HeSoTangKinhPhi>
+    <SinhVienChuTri>
+      <MaSo>SV012</MaSo>
+      <HoTen>Luu Thi Oanh</HoTen>
+      <Khoa>Khoa Cong Nghe Thong Tin</Khoa>
+    </SinhVienChuTri>
+    <GiangVienHuongDan>
+      <MaSo>GV005</MaSo>
+      <HoTen>TS. Dang Van Hung</HoTen>
+      <Khoa>Khoa Cong Nghe Thong Tin</Khoa>
+    </GiangVienHuongDan>
+    <MoiTruong>mobile</MoiTruong>
+  </DeTai>
+
+  <DeTai LoaiDeTai="KinhTe">
+    <MaDeTai>DT013</MaDeTai>
+    <TenDeTai>Phân tích xu hướng kinh doanh online sau COVID-19</TenDeTai>
+    <NgayBatDau>2024-01-10</NgayBatDau>
+    <NgayKetThuc>2024-04-30</NgayKetThuc>
+    <HeSoTangKinhPhi>1.0</HeSoTangKinhPhi>
+    <SinhVienChuTri>
+      <MaSo>SV013</MaSo>
+      <HoTen>Truong Van Phat</HoTen>
+      <Khoa>Khoa Kinh Te</Khoa>
+    </SinhVienChuTri>
+    <GiangVienHuongDan>
+      <MaSo>GV004</MaSo>
+      <HoTen>PGS.TS. Le Minh Giang</HoTen>
+      <Khoa>Khoa Kinh Te</Khoa>
+    </GiangVienHuongDan>
+    <SoCauHoiKhaoSat>95</SoCauHoiKhaoSat>
+  </DeTai>
+
+  <DeTai LoaiDeTai="LyThuyet">
+    <MaDeTai>DT014</MaDeTai>
+    <TenDeTai>Lý thuyết xác suất trong dự đoán thời tiết</TenDeTai>
+    <NgayBatDau>2025-01-01</NgayBatDau>
+    <NgayKetThuc>2025-06-30</NgayKetThuc>
+    <HeSoTangKinhPhi>1.0</HeSoTangKinhPhi>
+    <SinhVienChuTri>
+      <MaSo>SV014</MaSo>
+      <HoTen>Ngo Thi Quynh</HoTen>
+      <Khoa>Khoa Toan Hoc</Khoa>
+    </SinhVienChuTri>
+    <GiangVienHuongDan>
+      <MaSo>GV002</MaSo>
+      <HoTen>PGS. Pham Van Cuong</HoTen>
+      <Khoa>Khoa Toan Hoc</Khoa>
+    </GiangVienHuongDan>
+    <ApDungThucTe>false</ApDungThucTe>
+  </DeTai>
+
+  <DeTai LoaiDeTai="CongNghe">
+    <MaDeTai>DT015</MaDeTai>
+    <TenDeTai>Phần mềm quản lý nhà hàng trên Windows</TenDeTai>
+    <NgayBatDau>2024-03-15</NgayBatDau>
+    <NgayKetThuc>2024-06-30</NgayKetThuc>
+    <HeSoTangKinhPhi>1.0</HeSoTangKinhPhi>
+    <SinhVienChuTri>
+      <MaSo>SV015</MaSo>
+      <HoTen>Duong Van Sang</HoTen>
+      <Khoa>Khoa Cong Nghe Thong Tin</Khoa>
+    </SinhVienChuTri>
+    <GiangVienHuongDan>
+      <MaSo>GV001</MaSo>
+      <HoTen>TS. Tran Thi Bich</HoTen>
+      <Khoa>Khoa Cong Nghe Thong Tin</Khoa>
+    </GiangVienHuongDan>
+    <MoiTruong>window</MoiTruong>
+  </DeTai>
+
+</DanhSachDeTai>

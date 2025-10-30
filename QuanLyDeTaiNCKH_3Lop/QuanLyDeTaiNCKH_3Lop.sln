@@ -1,0 +1,48 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36603.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GUI_QLDeTai", "GUI_QLDeTai\GUI_QLDeTai.csproj", "{75E42503-C885-45AA-A7B9-1CA870169767}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BLL_QLDeTai", "BLL_QLDeTai\BLL_QLDeTai.csproj", "{78892333-84AA-4A52-A71F-201C9966AD45}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DAL_QLDeTai", "DAL_QLDeTai\DAL_QLDeTai.csproj", "{AE85ED1E-DBB2-40AC-80F2-AE87123D8575}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DTO_QLDeTai", "DTO_QLDeTai\DTO_QLDeTai.csproj", "{596D98E0-1086-4FCF-9D1B-4B18ED288185}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Data", "Data", "{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}"
+	ProjectSection(SolutionItems) = preProject
+		Data\DanhSachDeTai.xml = Data\DanhSachDeTai.xml
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{75E42503-C885-45AA-A7B9-1CA870169767}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{75E42503-C885-45AA-A7B9-1CA870169767}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{75E42503-C885-45AA-A7B9-1CA870169767}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{75E42503-C885-45AA-A7B9-1CA870169767}.Release|Any CPU.Build.0 = Release|Any CPU
+		{78892333-84AA-4A52-A71F-201C9966AD45}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{78892333-84AA-4A52-A71F-201C9966AD45}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{78892333-84AA-4A52-A71F-201C9966AD45}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{78892333-84AA-4A52-A71F-201C9966AD45}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AE85ED1E-DBB2-40AC-80F2-AE87123D8575}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AE85ED1E-DBB2-40AC-80F2-AE87123D8575}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AE85ED1E-DBB2-40AC-80F2-AE87123D8575}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AE85ED1E-DBB2-40AC-80F2-AE87123D8575}.Release|Any CPU.Build.0 = Release|Any CPU
+		{596D98E0-1086-4FCF-9D1B-4B18ED288185}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{596D98E0-1086-4FCF-9D1B-4B18ED288185}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{596D98E0-1086-4FCF-9D1B-4B18ED288185}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{596D98E0-1086-4FCF-9D1B-4B18ED288185}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4ABFFC70-6566-4427-9073-68E5C344B7AA}
+	EndGlobalSection
+EndGlobal

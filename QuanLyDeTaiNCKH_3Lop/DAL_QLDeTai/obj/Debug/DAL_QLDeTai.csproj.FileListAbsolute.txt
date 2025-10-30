@@ -1,0 +1,9 @@
+D:\Lưu code\C#\QuanLyDeTaiNCKH_3Lop\DAL_QLDeTai\bin\Debug\DAL_QLDeTai.dll
+D:\Lưu code\C#\QuanLyDeTaiNCKH_3Lop\DAL_QLDeTai\bin\Debug\DAL_QLDeTai.pdb
+D:\Lưu code\C#\QuanLyDeTaiNCKH_3Lop\DAL_QLDeTai\bin\Debug\DTO_QLDeTai.dll
+D:\Lưu code\C#\QuanLyDeTaiNCKH_3Lop\DAL_QLDeTai\bin\Debug\DTO_QLDeTai.pdb
+D:\Lưu code\C#\QuanLyDeTaiNCKH_3Lop\DAL_QLDeTai\obj\Debug\DAL_QLDeTai.csproj.AssemblyReference.cache
+D:\Lưu code\C#\QuanLyDeTaiNCKH_3Lop\DAL_QLDeTai\obj\Debug\DAL_QLDeTai.csproj.CoreCompileInputs.cache
+D:\Lưu code\C#\QuanLyDeTaiNCKH_3Lop\DAL_QLDeTai\obj\Debug\DAL_QLDe.5FEF1BD6.Up2Date
+D:\Lưu code\C#\QuanLyDeTaiNCKH_3Lop\DAL_QLDeTai\obj\Debug\DAL_QLDeTai.dll
+D:\Lưu code\C#\QuanLyDeTaiNCKH_3Lop\DAL_QLDeTai\obj\Debug\DAL_QLDeTai.pdb
